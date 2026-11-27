@@ -1,0 +1,176 @@
+/* Benzatine Exact Theme Stylesheet
+   Colors extracted from benzatine.com:
+   --primary-color: #1f473e (Deep Forest Pine Green)
+   --secondary-color: #f1ecdc (Warm Cream / Ivory)
+   --theme-color-2: #dcdbcc (Warm Stone / Sage Beige)
+   --theme-color-3: #88998d (Muted Sage)
+   --theme-color-4: #49685e (Medium Pine Sage)
+*/
+
+:root {
+  --heading-font: "Clash Display", sans-serif;
+  --body-font: "Clash Grotesk", sans-serif;
+  --primary-color: #1f473e;
+  --secondary-color: #f1ecdc;
+  --theme-color-2: #dcdbcc;
+  --theme-color-3: #88998d;
+  --theme-color-4: #49685e;
+  --border-primary-color: linear-gradient(90deg, #f1ecdc 0%, #1f473e 50%, #f1ecdc 100%);
+}
+
+html {
+  scroll-padding-top: 5rem;
+}
+
+/* Benzatine Gradient Dividers */
+.benz-divider {
+  width: 140px;
+  height: 2px;
+  background: linear-gradient(90deg, #f1ecdc 0%, #1f473e 50%, #f1ecdc 100%);
+}
+
+.benz-divider-light {
+  width: 140px;
+  height: 2px;
+  background: linear-gradient(90deg, #1f473e 0%, #f1ecdc 50%, #1f473e 100%);
+}
+
+/* Navbar Default State (Over Deep Pine Hero) */
+.home-nav {
+  background-color: transparent;
+}
+
+.home-nav .brand-badge {
+  background-color: #f1ecdc;
+  color: #1f473e;
+}
+
+.home-nav .nav-brand-title,
+.home-nav .nav-brand-sub,
+.home-nav .nav-link,
+.home-nav .nav-mobile-btn {
+  color: #f1ecdc;
+}
+
+.home-nav .nav-link:hover {
+  color: #dcdbcc;
+}
+
+.home-nav .scheduled-btn {
+  background-color: #f1ecdc;
+  color: #1f473e;
+}
+
+.home-nav .scheduled-btn:hover {
+  background-color: #dcdbcc;
+}
+
+/* Navbar Scrolled State (Benzatine Cream Sticky Header) */
+.home-nav.navbar-scrolled {
+  background-color: rgba(241, 236, 220, 0.96);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(31, 71, 62, 0.15);
+  box-shadow: 0 8px 24px -10px rgba(31, 71, 62, 0.18);
+}
+
+.home-nav.navbar-scrolled .brand-badge {
+  background-color: #1f473e;
+  color: #f1ecdc;
+}
+
+.home-nav.navbar-scrolled .nav-brand-title,
+.home-nav.navbar-scrolled .nav-link,
+.home-nav.navbar-scrolled .nav-mobile-btn {
+  color: #1f473e;
+}
+
+.home-nav.navbar-scrolled .nav-brand-sub {
+  color: #49685e;
+}
+
+.home-nav.navbar-scrolled .nav-link:hover {
+  color: #49685e;
+}
+
+.home-nav.navbar-scrolled .scheduled-btn {
+  background-color: #1f473e;
+  color: #f1ecdc;
+}
+
+.home-nav.navbar-scrolled .scheduled-btn:hover {
+  background-color: #15322b;
+}
+
+/* Skill Tags */
+.skill-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.35rem 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  border-radius: 0.5rem;
+  background-color: #f1ecdc;
+  color: #1f473e;
+  border: 1px solid rgba(31, 71, 62, 0.2);
+  transition: all 0.2s ease-in-out;
+}
+
+.skill-tag:hover {
+  background-color: #1f473e;
+  color: #f1ecdc;
+  border-color: #1f473e;
+  transform: translateY(-1px);
+}
+
+.skill-tag.highlight {
+  background-color: #1f473e;
+  color: #f1ecdc;
+  border-color: #1f473e;
+  font-weight: 600;
+}
+
+/* Project Filter Buttons (Inside #1f473e Dark Pine Section) */
+.project-filter-btn {
+  background-color: rgba(241, 236, 220, 0.12);
+  border: 1px solid rgba(241, 236, 220, 0.35);
+  color: #f1ecdc;
+}
+
+.project-filter-btn:hover {
+  background-color: rgba(241, 236, 220, 0.25);
+}
+
+.project-filter-btn.active {
+  background-color: #f1ecdc;
+  color: #1f473e;
+  border-color: #f1ecdc;
+  box-shadow: 0 4px 14px 0 rgba(0, 0, 0, 0.18);
+}
+
+/* Smooth Card Hover */
+.project-card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-4px);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1ecdc;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #88998d;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #1f473e;
+}
